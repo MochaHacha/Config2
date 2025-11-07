@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 import argparse
 import os
 import sys
@@ -74,3 +74,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+#python Untitled-1.py --package-name Qoss  --repo https://cmekmfmkdmkvdkmfv --mode remote --version 1.2.0 --output graph.png --ascii on --depth 3 --filter core
+
